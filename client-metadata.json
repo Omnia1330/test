@@ -1,7 +1,7 @@
 {
   "client_id": "https://Omnia1330.github.io/test/client-metadata.json",
   "client_name": "EchoNova Pentest Client",
-  "redirect_uris": ["http://localhost:8765/callback"],
+  "redirect_uris": ["http://127.0.0.1:8765/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none"
